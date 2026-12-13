@@ -1,0 +1,68 @@
+Lab 01 – Introduction to Networking
+
+                                                        -Project Overview
+
+In this lab, I used Cisco Packet Tracer to design a basic network infrastructure connecting two simulated company branches located in New York and Tokyo.
+
+The purpose of this project was to develop hands-on experience with networking devices, network topology design, and the connections between different parts of a network.
+
+                                                      -Tools and Technologies
+
+Cisco Packet Tracer
+
+Cisco 2911 Routers
+
+Cisco 2960 Switches
+
+Cisco ASA 5505 Firewalls
+
+Local Area Networks (LAN)
+
+Wide Area Networks (WAN)
+
+Ethernet connections
+                                                   -Network Design
+
+New York Branch
+
+The New York branch contains two desktop computers connected to a switch. The switch connects to a router and firewall, which provide the network's connection toward the simulated internet.
+
+Tokyo Branch
+
+The Tokyo branch contains two servers connected to a switch. The branch also includes a router and firewall.
+
+Simulated Internet
+
+A central router represents the internet and connects the two branch networks. An additional laptop represents an external device for future network security simulations.
+
+                                                    -Skills Developed
+
+Designing network topologies
+
+Identifying common networking devices
+
+Connecting networking equipment
+
+Understanding the roles of routers and switches
+
+Understanding firewall placement
+
+Understanding LAN and WAN infrastructure
+
+Using Cisco Packet Tracer
+
+                                                      -Future Improvements
+
+Configure IPv4 addressing and subnet masks.
+
+Configure routing between both branches.
+
+Configure firewall security policies.
+
+Test connectivity using ping.
+
+Implement VLANs and network segmentation.
+
+                                                         -Conclusion
+
+This lab helped me develop a foundational understanding of network infrastructure and how different networking devices work together. It serves as a starting point for more advanced networking and network security projects.
